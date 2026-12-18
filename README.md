@@ -1,6 +1,6 @@
 # Urnik Impol — spletna aplikacija (iPhone)
 
-Urnik izmen (1.–4. izmena) za december 2026 – december 2027, z označenimi dnevi plače. Ista aplikacija kot Android
+Urnik izmen (1.–4. izmena) za november 2026 – december 2027, z označenimi dnevi plače. Ista aplikacija kot Android
 verzija, kot spletna aplikacija, ki jo na iPhone namestiš z začetnega zaslona.
 Deluje tudi brez interneta; dopust, bolniška in opombe ostanejo samo na tvojem telefonu.
 
